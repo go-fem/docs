@@ -7,7 +7,7 @@
 <https://go-fem.github.io/docs/>.
 
 A [Hugo](https://gohugo.io/) site with the [tannevaled/hextra](https://github.com/tannevaled/hextra)
-fork of the [Hextra](https://github.com/imfing/hextra) theme (pinned to v0.16.0),
+fork of the [Hextra](https://github.com/imfing/hextra) theme (pinned to v0.26.0),
 built the same way as the [go-bignum documentation](https://github.com/go-bignum/docs),
 with go-fem's branding. The organization is **planned (wave 3)** and has no
 library yet: the site gives its scope, its plan (a link to
@@ -41,7 +41,7 @@ exists yet, so the pages are published under `main/`.
 | `layouts/_partials/custom/content-begin.html` | the outdated-version banner (reads `versions.json`) |
 | `layouts/_partials/favicons.html` | the brand's favicons |
 | `assets/css/custom.css` | the brand colour as Hextra's primary colour, the table headers |
-| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.16.0 |
+| `themes/hextra` | submodule: [tannevaled/hextra](https://github.com/tannevaled/hextra), pinned to v0.26.0 |
 | `branding` | submodule: [go-fem/brand](https://github.com/go-fem/brand) (the mark, its PNGs and ICO) |
 | `scripts/publish-version.sh` | puts one build into a `gh-pages` checkout and rewrites `versions.json`, `latest` and the root redirect |
 
